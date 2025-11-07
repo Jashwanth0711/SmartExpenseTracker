@@ -1,0 +1,14 @@
+[
+    {
+        "date": "2025-11-05",
+        "category": "Food",
+        "amount": 200.0,
+        "description": "Rice with chicken"
+    },
+    {
+        "date": "2025-11-05",
+        "category": "Party",
+        "amount": 3000.0,
+        "description": "Birthday celebration"
+    }
+]

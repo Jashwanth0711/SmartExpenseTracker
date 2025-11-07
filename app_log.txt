@@ -1,0 +1,13 @@
+[2025-11-05 05:29:15] Function 'add_expense' executed in 67.2747s
+[2025-11-05 05:30:28] Function 'view_expenses' executed in 0.0417s
+[2025-11-05 05:31:29] Function 'generate_monthly_summary' executed in 20.4102s
+[2025-11-05 05:32:23] Function 'add_expense' executed in 66.8765s
+[2025-11-05 05:33:34] Function 'view_expenses' executed in 0.0000s
+[2025-11-05 05:34:28] Function 'add_expense' executed in 24.2193s
+[2025-11-05 13:18:56] Function 'view_expenses' executed in 0.0000s
+[2025-11-05 13:21:08] Function 'view_expenses' executed in 0.0000s
+[2025-11-05 13:23:21] Function 'view_expenses' executed in 0.0000s
+[2025-11-05 13:45:36] Function 'generate_monthly_summary' executed in 22.7346s
+[2025-11-05 16:40:57] Function 'view_expenses' executed in 0.0244s
+[2025-11-05 16:42:01] Function 'view_expenses' executed in 0.0449s
+[2025-11-06 08:03:30] Function 'view_expenses' executed in 0.0041s
